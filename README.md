@@ -8,7 +8,7 @@ Files to upload to your DreamHost domain folder (usually `/home/your-user/yourdo
 - `styles.css` — Shared styling
 
 ## Before going live
-1. Replace `nikosgreb@icloud.com` in `index.html`, `privacy.html`, and `support.html` with your real support email.
+1. Replace `lodglysupport@icloud.com` in `index.html`, `privacy.html`, and `support.html` with your real support email.
 2. Once your App Store link is live, update the `Coming Soon to iPhone` button in `index.html` to point to your App Store URL.
 
 ## Uploading to DreamHost
